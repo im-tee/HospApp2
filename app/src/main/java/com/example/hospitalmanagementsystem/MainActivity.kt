@@ -11,7 +11,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import com.example.hospitalmanagementsystem.navigations.AppNavHost
+import com.example.hospitalmanagementsystem.navigation.AppNavHost
 import com.example.hospitalmanagementsystem.ui.theme.HospitalManagementSystemTheme
 
 class MainActivity : ComponentActivity() {
@@ -20,8 +20,9 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             HospitalManagementSystemTheme {
-            AppNavHost()
-            }
+                AppNavHost()
+                }
+
         }
     }
 }
